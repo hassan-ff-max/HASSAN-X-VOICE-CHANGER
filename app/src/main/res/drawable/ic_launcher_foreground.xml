@@ -1,0 +1,29 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden outer circle -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,12 A42,42 0,1 1,54 96 A42,42 0,1 1,54 12" />
+
+    <!-- Black inner circle -->
+    <path
+        android:fillColor="#090909"
+        android:pathData="M54,20 A34,34 0,1 1,54 88 A34,34 0,1 1,54 20" />
+
+    <!-- Microphone body -->
+    <path
+        android:fillColor="#F5D76E"
+        android:pathData="M48,34 Q48,27 54,27 Q60,27 60,34 L60,55 Q60,62 54,62 Q48,62 48,55 Z" />
+
+    <!-- Microphone support -->
+    <path
+        android:fillColor="#F5D76E"
+        android:pathData="M38,50 L42,50 Q42,66 54,66 Q66,66 66,50 L70,50 Q70,69 57,73 L57,79 L64,79 L64,83 L44,83 L44,79 L51,79 L51,73 Q38,69 38,50 Z" />
+
+</vector>
