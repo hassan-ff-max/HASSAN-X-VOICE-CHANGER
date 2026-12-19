@@ -1,0 +1,30 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main Background -->
+    <color name="background_dark">#090909</color>
+    <color name="background_secondary">#121212</color>
+    <color name="background_card">#1B1B1B</color>
+
+    <!-- Luxury Gold -->
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_light">#F5D76E</color>
+    <color name="gold_dark">#997515</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#BDBDBD</color>
+    <color name="text_muted">#777777</color>
+
+    <!-- Status -->
+    <color name="success_green">#28C76F</color>
+    <color name="error_red">#EA5455</color>
+    <color name="warning_orange">#FF9F43</color>
+
+    <!-- UI -->
+    <color name="divider_color">#333333</color>
+    <color name="button_text">#101010</color>
+    <color name="transparent_color">#00000000</color>
+
+</resources>
